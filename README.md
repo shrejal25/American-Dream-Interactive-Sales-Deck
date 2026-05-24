@@ -2,7 +2,7 @@
 
 An immersive, browser-based, interactive sales presentation deck designed for **American Dream** (East Rutherford, New Jersey). Built as a next-generation replacement for traditional static PDF slides and scattered media spreadsheets, this application allows commercial representatives to tell a unified, high-stakes story of scale, luxury, and entertainment to prospective retail tenants, corporate sponsors, and event organizers.
 
-Live Deployment: **[GitHub Pages / Vercel / Netlify Deployable]**
+Live Deployment: **https://american-dream-interactive-sales-deck.onrender.com**
 
 ---
 
